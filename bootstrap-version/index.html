@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SITOBA - Inventory Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="custom.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="../assets/sitoba.png" alt="Sitoba Logo" width="120">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item mx-2"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="#pricing">Pricing</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item mx-2"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="position-relative d-flex align-items-center text-white"
+        style="background-image: url('../assets/home.png'); background-size: cover; background-position: center; height: 80vh;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+        <div class="container position-relative z-2">
+            <div class="col-lg-6">
+                <h1 class="display-5 fw-bold mb-3">Build Better Experiences</h1>
+                <p class="lead mb-4">Our platform helps you create, manage, and scale modern digital solutions with
+                    ease.</p>
+                <div class="d-flex gap-3">
+                    <a href="https://github.com/IndhahPujihastuti" class="btn btn-secondary px-4" target="_blank">Start
+                        Now</a>
+                    <a href="#" class="btn btn-outline-light px-4">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-5">Our Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 h-100">
+                        <img src="../assets/feature1.svg" alt="Fast Performance" class="mx-auto mb-3" width="80">
+                        <h5 class="fw-semibold">Fast Performance</h5>
+                        <p class="text-muted">Experience lightning-fast performance optimized for your business.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 h-100">
+                        <img src="../assets/feature2.svg" alt="Scalable System" class="mx-auto mb-3" width="80">
+                        <h5 class="fw-semibold">Scalable System</h5>
+                        <p class="text-muted">Grow your platform effortlessly with our reliable infrastructure.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 h-100">
+                        <img src="../assets/feature3.svg" alt="24/7 Support" class="mx-auto mb-3" width="80">
+                        <h5 class="fw-semibold">24/7 Support</h5>
+                        <p class="text-muted">Our dedicated support team is here to assist you anytime.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-5 bg-light text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-3">Choose Your Plan</h2>
+            <p class="text-muted mb-5">Select a plan that fits your construction materials inventory needs.</p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card plan p-4 border rounded-4 h-100" data-plan="starter">
+                        <h4 class="fw-semibold mb-3">Starter</h4>
+                        <h2 class="fw-bold">$9<span class="fs-6 text-muted">/month</span></h2>
+                        <ul class="list-unstyled text-muted mt-3 mb-4">
+                            <li>✔️ 1 Warehouse</li>
+                            <li>✔️ Up to 50 Products</li>
+                            <li>✔️ Basic Stock Report</li>
+                            <li>❌ No Multi-User Access</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary w-100">Choose Plan</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card plan border-2 border-secondary shadow-lg p-4 rounded-4 h-100 active position-relative"
+                        data-plan="pro">
+                        <span class="badge bg-secondary position-absolute top-0 end-0 m-2">Best Value</span>
+                        <h4 class="fw-semibold mt-4">Professional</h4>
+                        <h2 class="fw-bold">$19<span class="fs-6 text-muted">/month</span></h2>
+                        <ul class="list-unstyled text-muted mt-3 mb-4">
+                            <li>✔️ Up to 3 Warehouses</li>
+                            <li>✔️ Unlimited Products</li>
+                            <li>✔️ Multi-User Access</li>
+                            <li>✔️ Reports & Analytics</li>
+                            <li>✔️ Low Stock Alerts</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary w-100">Choose Plan</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card plan p-4 border rounded-4 h-100" data-plan="enterprise">
+                        <h4 class="fw-semibold mb-3">Enterprise</h4>
+                        <h2 class="fw-bold">$39<span class="fs-6 text-muted">/month</span></h2>
+                        <ul class="list-unstyled text-muted mt-3 mb-4">
+                            <li>✔️ Unlimited Warehouses</li>
+                            <li>✔️ API Integration</li>
+                            <li>✔️ Custom Roles</li>
+                            <li>✔️ 24/7 Premium Support</li>
+                            <li>✔️ Full Reports</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary w-100">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-4">About Sitoba</h2>
+            <p class="text-muted mx-auto" style="max-width: 700px;">
+                Sitoba is a technology company specializing in building material inventory management.
+                Our mission is to help construction and supply businesses manage their stock efficiently through
+                smart, scalable, and user-friendly software solutions.
+            </p>
+            <p class="text-muted mx-auto" style="max-width: 700px;">
+                Since its founding in 2020, Sitoba has supported numerous clients in optimizing their inventory
+                processes, reducing operational costs, and improving business productivity.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-light text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-3">Get in Touch</h2>
+            <p class="text-muted mb-5">We'd love to hear from you! Send us a message and we'll respond shortly.</p>
+
+            <form class="mx-auto" style="max-width: 500px;">
+                <input type="text" class="form-control mb-3" placeholder="Your Name">
+                <input type="email" class="form-control mb-3" placeholder="Your Email">
+                <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn-secondary w-100">Send Message</button>
+            </form>
+
+            <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-4 mt-5 text-muted">
+
+                <!-- WhatsApp -->
+                <div class="d-flex align-items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+                        <path fill="#25D366"
+                            d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.4 0 .03 5.37.03 12.03c0 2.12.56 4.19 1.63 6.01L0 24l6.14-1.6a11.95 11.95 0 0 0 5.92 1.56h.01c6.66 0 12.03-5.37 12.03-12.03a11.82 11.82 0 0 0-3.58-8.45z" />
+                        <path fill="#FFF"
+                            d="M17.34 14.3c-.29-.14-1.72-.85-1.99-.95-.27-.1-.46-.14-.65.14-.19.29-.75.94-.92 1.13-.17.19-.34.2-.63.07a7.33 7.33 0 0 1-2.16-1.33 8.4 8.4 0 0 1-1.57-1.96c-.17-.28-.02-.43.13-.56.13-.13.3-.34.44-.5.14-.16.19-.28.28-.47.09-.18.05-.35-.03-.5-.08-.14-.72-1.74-.99-2.37-.26-.61-.52-.53-.72-.54l-.62-.01c-.2 0-.53.08-.81.37s-1.06 1.04-1.06 2.53 1.09 2.93 1.25 3.13c.15.2 2.16 3.43 5.23 4.68.73.32 1.29.5 1.74.64.73.23 1.38.2 1.9.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.27.18-1.43-.08-.16-.28-.24-.57-.38z" />
+                    </svg>
+                    <span class="small text-muted">+62 853-2690-8226</span>
+                </div>
+
+                <!-- Email -->
+                <div class="d-flex align-items-center gap-2">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" class="me-2">
+                        <rect x="3" y="5" width="18" height="14" rx="2" ry="2"></rect>
+                        <path d="M3 7l9 6 9-6"></path>
+                    </svg>
+                    <span class="small">indhahpujihastuti4@gmail.com</span>
+                </div>
+
+                <!-- Phone -->
+                <div class="d-flex align-items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2" class="text-secondary me-2">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.81.34 1.6.64 2.36a2 2 0 0 1-.45 2.11l-1.27 1.27a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.76.3 1.55.52 2.36.64A2 2 0 0 1 22 16.92Z" />
+                    </svg>
+                    <span class="small">+62 853 2690 8226</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white text-center py-3">
+        <p class="mb-0">© 2025 SITOBA. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const plans = document.querySelectorAll(".plan");
+        plans.forEach(plan => {
+            plan.addEventListener("click", () => {
+                plans.forEach(p => p.classList.remove("border-2", "border-secondary", "shadow-lg"));
+                plan.classList.add("border-2", "border-secondary", "shadow-lg");
+            });
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
