@@ -1,0 +1,28 @@
+# Landing Page Website
+
+This project is a simple responsive landing page built with **HTML**, **CSS (Tailwind)**, and **JavaScript**.
+
+## 🧩 Features
+- Responsive design using Tailwind CSS
+- Interactive pricing section
+- Floating WhatsApp button
+- Clean and modern UI
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run this project locally:
+
+```bash
+# Clone this repository
+git clone https://github.com/USERNAME/landing-page.git
+
+# Go into the project directory
+cd landing-page
+
+# Install dependencies
+npm install
+
+# Start the development server
+npx tailwindcss -i ./input.css -o ./output.css --watch
